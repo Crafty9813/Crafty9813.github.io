@@ -326,6 +326,40 @@ figcaption {
   margin-bottom: 0.35rem;
 }
 
+/* Link list with an image beside it (stacks on narrow screens) */
+.link-list:has(.links-with-image) {
+  max-width: 1100px;
+}
+
+.links-with-image {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.links-with-image ul {
+  flex: 1 1 0;
+  margin: 0;
+}
+
+.links-with-image img {
+  flex: 0 1 40%;
+  max-width: 420px;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+  .links-with-image {
+    flex-direction: column;
+  }
+
+  .links-with-image img {
+    max-width: 100%;
+  }
+}
+
 .closing-note {
   margin: 2.5rem 0 0;
 }

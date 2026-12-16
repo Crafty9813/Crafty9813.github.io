@@ -28,7 +28,7 @@
 
         <!--INTRO PARAGRAPH-->
         <p>
-          (and I'm really into engineering, all self-taught).
+          (and I'm really into engineering, all self-taught and passionate since I was young).
           Scroll down to view some of my work, which ranges from elementary school to now!
         </p>
 
@@ -87,16 +87,23 @@
           <span>Raw chassis</span>
         </div>
         <div class="photo">
+          <img loading="lazy" src="images/sprocket.png" class="uncropped"/>
+          <span>Sprocket design with handy split in half feature, I used an online sprocket generator tool to get the #40 chain pitch and then
+            added these cutouts in CAD so I could assemble it around the axle easily.
+          </span>
+        </div>
+        <div class="photo">
           <video controls preload="metadata" playsinline>
             <source src="videos/gokart.mp4#t=0.001" type="video/mp4" />
           </video>
-          <span>How it drives so far</span>
+          <span>It works! I need to make it safer and add autonomous capabilities now. I'm driving
+            it very slow because my mom is worried about me getting hurt (cough cough I got hurt last time while turning I fell off due to immense inertia)
+          </span>
         </div>
       </div>
       <figcaption>
-        I'm building an 8 ft long go-kart (that I plan to make autonomous) in my garage to learn more about vehicle design. I designed the frame in Fusion and learned how to weld by watching YouTube videos. I'm using rack and pinion steering with standard Ackermann geometry (the inner wheel angles more during a turn to reduce wear), and I chose negative camber for the front wheels to help with cornering. I hope to someday make new types of vehicles that are more efficient and eco-friendly, and this is a good start.
-        It so far can drive but I need a clutch, I can't find any that fit my 530 chain so I plan to CNC a custom sprocket that fits onto a regular clutch or CNC a #35 or smaller chain sized sprocket for the rear axle. After I do that, I plan to add computer vision to possibly make it FSD-ish or just send alerts to the driver. I'll probably
-        use a motor to turn the steering wheel.
+        I'm building an 9 ft long go-kart (that I plan to make autonomous) in my garage to learn more about vehicle design. I designed the frame in Fusion and learned how to weld by watching YouTube videos. I'm using rack and pinion steering with standard Ackermann geometry (the inner wheel angles more during a turn to reduce wear), and I chose negative camber for the front wheels to help with cornering. I hope to someday make new types of vehicles that are more efficient and eco-friendly, and this is a good start.
+        I custom designed my rear axle sprocket as no off the shelf ones existed and got it laser cut by ACP Waterjet. I plan to add computer vision to possibly make it FSD-ish, right now it has an ultrasonic sensor that alerts me if another car or object is nearby.
       </figcaption>
     </figure>
     </section>
@@ -248,19 +255,22 @@
 
     <div id="internship" class="section">
       <div class="link-list">
-        <p>Full video to come once paper is published! But here's some stuff so far:</p>
+        <p>Paper has been submitted to RSS, here's some stuff so far:</p>
+        <div class="links-with-image">
         <ul>
           <li><a href = "https://www.youtube.com/watch?v=MQXMpdkR3Xk" target="_blank">Running at 2.5 m/s</a></li>
           <li><a href="https://www.youtube.com/watch?v=cqtfJ4dzwqQ" target="_blank">Another walking demo</a></li>
           <li><a href="https://www.youtube.com/watch?v=OzixWgDghNU" target="_blank">Homing sequence for upper body</a></li>
           <li><a href="https://www.youtube.com/watch?v=oQw490ltlgE" target="_blank">Actuator control via CAN ID</a></li>
           <li><a href="https://www.youtube.com/watch?v=chNH1uO2mus" target="_blank">RL walking policy</a></li>
-          <li><a href="https://www.youtube.com/watch?v=mGSUyg_uHX8" target="_blank">Imitation Learning</a></li>
+          <li><a href="https://www.youtube.com/watch?v=mGSUyg_uHX8" target="_blank">Imitation Learning using AMASS CMU MoCap data</a></li>
           <li><a href="https://www.youtube.com/watch?v=QO2nbzElmEE" target="_blank">RL pick place policy</a></li>
           <li><a href="https://www.youtube.com/watch?v=Zwm-jmB_5Uc" target="_blank">RL running policy</a></li>
-          <li><a href="https://www.youtube.com/watch?v=nOIj7djkZ4M" target="_blank">Motor GUI control (with cmds & feedback like torque, velocity, pos, kP, kD)</a></li>
+          <li><a href="https://www.youtube.com/watch?v=nOIj7djkZ4M" target="_blank">Motor GUI control (with cmds & feedback like torque, velocity, pos, kP, kD), STM32 code running FOC</a></li>
           <li><a href="https://www.youtube.com/shorts/ISAehuZ_3Ek" target="_blank">Walking motion tethered</a></li>
         </ul>
+          <img loading="lazy" src="images/abstract.png" alt="Abstract"/>
+        </div>
         <p>My contributions included RL and imitation learning in IsaacLab and mjlab, STM32 and Teensy work, motor control and GUIs (like sending MIT mode commands), finding torque constants, PCB design, CAD, soldering, CNCing, and 3D printing. Fitting our custom motor controllers and all the other components into the body was very hard, so I organized the robot by designing and 3D printing holders. Reward functions were the most difficult part of training: the legs collided, and I was trying to minimize torque on the ankle joints, which were at their torque limit during running.</p>
       </div>
 
@@ -446,7 +456,7 @@
         <figure>
           <img loading="lazy" src="images/gui.png"/>
           <figcaption>
-            I did a lot of GUI work for custom motor controllers like sending commands, graphing vel, kp, kd, torque, pos, thermistor temperature, bus voltage, etc.
+            I did a lot of GUI work for custom motor controllers running FOC like sending commands, graphing vel, kp, kd, torque, pos, thermistor temperature, bus voltage, etc.
           </figcaption>
         </figure>
 
@@ -458,7 +468,7 @@
         <figure>
           <img loading="lazy" src="images/gui2.png"/>
           <figcaption>
-            First prototype GUI for custom motor controller. See in video link above.
+            First prototype GUI for custom motor controller running FOC. See in video link above.
           </figcaption>
         </figure>
 
@@ -809,7 +819,7 @@
         <figure>
           <img loading="lazy" src="images/transmitter.jpeg"/>
           <figcaption>
-            Transmitter closeup
+            Transmitter closeup, this was for a mini pocket sized FPV diff drive spy robot.
           </figcaption>
         </figure>
 
@@ -941,7 +951,7 @@
           </video>
           <figcaption>
             My fully custom Arduino swerve drive I made during 8th grade summer. I DIYed everything except for raw metal. 
-            The aluminum is from Ace and I manually cut and drilled it. See <a href="https://www.youtube.com/watch?v=aqNaRZ-8xvA" target="_blank">here</a>
+            The aluminum is from Ace and I manually cut and drilled every single hole and piece with my handsaw and drill like all my other projects. See <a href="https://www.youtube.com/watch?v=aqNaRZ-8xvA" target="_blank">here</a>
             for more on my 3D-printed module design! Or <a href="https://www.youtube.com/watch?v=Gk0d0M-TI34" target="_blank">here</a> for a full summary
           </figcaption>
         </figure>
@@ -963,7 +973,7 @@
         <figure>
           <img loading="lazy" src="images/swerve-cad.jpg"/>
           <figcaption>
-            Here's part of my swerve module CAD. As you can see I used bevel gears and some spur gears
+            Here's part of my swerve module CAD so you can see the mechanism. As you can see I used bevel gears and some spur gears
             for the drive motor -> wheel and the steering motor directly drives the bottom
             spur gear screwed into the whole module.
           </figcaption>
@@ -973,6 +983,13 @@
           <img loading="lazy" src="images/swerve2.jpeg"/>
           <figcaption>
             My swerve module CAD with the motor mount cover
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/swerve-module.png"/>
+          <figcaption>
+            Closeup of my swerve module (I didn't glue on the rubber for the wheels in this photo, yes I superglued rubberbands as wheels)
           </figcaption>
         </figure>
 
@@ -1014,13 +1031,9 @@
           </video>
           <figcaption>
             I made a treaded robot using exercise bands. It can go over large obstacles but is simpler and more compact than
-            my rocker bogie rover. I'm using an Arduino and designed and printed out the white PLA parts. 
+            my rocker bogie rover. I'm using an Arduino and designed and printed out the white PLA support beams, wheels, and motor mounts. 
             See more <a href="https://www.youtube.com/watch?v=K8nPBGye_7A" target="_blank">here</a>.
           </figcaption>
-        </figure>
-
-        <figure>
-          <img loading="lazy" src="images/tank3.jpeg"/>
         </figure>
 
         <figure>
@@ -1065,6 +1078,20 @@
         </figure>
 
         <figure>
+          <img loading="lazy" src="images/mecanum.jpeg"/>
+          <figcaption>
+            Front
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/ir.jpeg"/>
+          <figcaption>
+            An IR sensor attachment to follow lines, see in <a href="https://www.youtube.com/shorts/0Mo4UGlEg1s" target="_blank">this video</a>.
+          </figcaption>
+        </figure>
+
+        <figure>
           <img loading="lazy" src="images/lin-slide.jpeg"/>
           <figcaption>
             Testing out my linear slide for my trash pickup robot.
@@ -1085,7 +1112,8 @@
         <figure>
           <img loading="lazy" src="images/cap-bot-cad.png"/>
           <figcaption>
-            Here's the CAD of my bottle cap pickup robot.
+            Here's the CAD of my bottle cap pickup robot, you can also see the flywheel mechanism here where I use a 
+            servo to push the bottle cap thru a curved ramp into the flywheel.
           </figcaption>
         </figure>
 
@@ -1113,6 +1141,15 @@
         </figure>
 
         <figure>
+          <video width="320" height="240" controls preload="metadata">
+            <source src="videos/lidar-bot.mp4#t=0.001" type="video/mp4" />
+          </video>
+          <figcaption>
+            Video of my LiDAR roomba
+          </figcaption>
+        </figure>
+
+        <figure>
           <img loading="lazy" src="images/roomba-cad.png"/>
           <figcaption>
             Here's the CAD of my LiDAR Roomba with a claw and Raspberry Pi for CV stuff.
@@ -1125,7 +1162,8 @@
           </video>
           <figcaption>
             I made a tiny state machine robot using an MPU-6050 in 8th grade so it can drive straight and resist external disturbance. 
-            I tuned PID quickly after making my first quadcopter. I made a tutorial on tuning P and D gains on my channel.
+            I tuned PID quickly after making my first quadcopter, and I made a tutorial on tuning P and D gains on my channel. It's pretty compact
+            and I made other more compact (you can fit inside your pocket) FPV versions too to spy on my family.
           </figcaption>
         </figure>
 
@@ -1134,7 +1172,7 @@
             <source src="videos/traffic.mp4#t=0.001" type="video/mp4" />
           </video>
           <figcaption>
-            I recently played with the TCS34725 color sensor and used it for a little traffic light demo for my bot
+            Using the TCS34725 color sensor for a traffic light demo for my bot
             to the left.
           </figcaption>
         </figure>
@@ -1142,7 +1180,7 @@
         <figure>
           <img loading="lazy" src="images/gyro-bot.png"/>
           <figcaption>
-            Closeup
+            Closeup. Btw the frame and wheels are all 3D printed and I designed it in Fusion. Wheel tire is a rubber band. I'm using an Arduino Nano.
           </figcaption>
         </figure>
 
@@ -1164,6 +1202,25 @@
           <figcaption>
             I made a unique battlebot in middle school that launches bottles. Same mech as the water rocket but w/o water, servo to release the pressure.
             I designed and 3D printed the chassis to hold the ball pump/PVC pipe launcher mech to mount everything.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/snow-rover.png"/>
+          <figcaption>
+            Snow rover (same 3D printer chassis but with the same thicker TPU wheels I designed for my mars rover.
+            Watch it <a href="https://www.youtube.com/shorts/IV-4v0-svKI" target="_blank">here</a>!
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/srover.png"/>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/linef.png"/>
+          <figcaption>
+            Line follower without MCU I made in middle school that didn't really work well, but I learned more about analog electronics.
           </figcaption>
         </figure>
       </div>
@@ -1360,9 +1417,9 @@
             <source src="videos/pioneerv2.mp4#t=0.001" type="video/mp4" />
           </video>
           <figcaption>
-            I made Pioneer V2 in only 20 hrs! Here I used it to help plant seeds for my mom.
-            You may be able to see the seeds falling.
-            See process <a href="https://www.youtube.com/watch?v=QmCtW8vHyMI" target="_blank">here</a>.
+            I made Pioneer V2 (30 in dia) in only 20 hrs! Here I used it to help plant seeds for my mom.
+            See process <a href="https://www.youtube.com/watch?v=QmCtW8vHyMI" target="_blank">here</a>. CAD for center piece
+            is essentially the same for Pioneer V3 but a bit less beefier.
           </figcaption>
         </figure>
 
@@ -1396,6 +1453,7 @@
           <img loading="lazy" src="images/rect.png"/>
           <figcaption>
             I made pretty interesting VTOL machines in middle school. See <a href="https://www.youtube.com/watch?v=WD8iW-1cNAE" target="_blank">here</a>.
+            This is a rectangular monocopter with a counteracting motor so it shouldn't spin, although it still did as I didn't put much mass on the counteracting motor.
           </figcaption>
         </figure>
 
@@ -1940,11 +1998,30 @@
             See me ride it <a href="https://www.youtube.com/watch?v=O2YB0duJgtc" target="_blank">here</a>
           </figcaption>
         </figure>
+
+        <figure>
+          <img loading="lazy" src="images/escooter.jpg"/>
+          <figcaption>
+            Modifying a escooter
+          </figcaption>
+        </figure>
       </div>
     </div>
 
     <div id="electronics" class="section">
       <div class="image-container">
+        <figure>
+          <img loading="lazy" src="images/beat-box.jpeg"/>
+          <figcaption>
+            Interesting thing I made recently using a rack and pinion...
+            see <a href="https://www.youtube.com/watch?v=CbdztzORtTU" target="_blank">here</a>!
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/music.jpeg"/>
+        </figure>
+        
         <figure>
           <video width="320" height="240" controls preload="metadata">
             <source src="videos/oscilloscope.mp4#t=0.001" type="video/mp4" />
@@ -2101,6 +2178,11 @@
             We later on built it out of wood using tools like drill press, mill, band saw, etc. and it got into the hall of fame!
             See the mechanism in action (in CAD) <a href="https://youtu.be/037ZYfKye5Y?t=19" target="_blank">here</a>
           </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/taser.jpeg"/>
+            <figcaption>DIY taser using the cheap 40,000V transformer I used for my ion thruster. Watch <a href="https://www.youtube.com/shorts/zWZTkeWnrvY" target="_blank">here</a>!</figcaption>
         </figure>
       </div>
     </div>
@@ -2263,6 +2345,17 @@
 
     <div id="workshop" class="section">
       <div class="image-container">
+        <figure>
+          <img loading="lazy" src="images/laptop.jpg"/>
+          <figcaption>
+            Fixing my mom's laptop, battery issue
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/laptop-batt.jpeg"/>
+        </figure>
+
         <figure>
           <img loading="lazy" src="images/heating.jpeg"/>
           <figcaption>
@@ -2444,10 +2537,32 @@
         </figure>
 
         <figure>
+          <img loading="lazy" src="images/bob4.png"/>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/bob2.png"/>
+          <figcaption>
+            Bob can transform into a little car too
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/bob3.png"/>
+        </figure>
+
+        <figure>
           <img loading="lazy" src="images/alarm.jpeg"/>
           <figcaption>
             This was a "security alarm" I made in elementary school. It uses an ultrasonic sensor to detect motion and 
             then a piezo buzzer and LEDs go off, and an LCD displays some text. This was my first ever Arduino project.
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/gc.jpeg"/>
+          <figcaption>
+            Google cardboard simple VR headset I made in middle school using cardboard and plastic bottle cutouts for the lenses which I hot glued and put water inside.
           </figcaption>
         </figure>
 
@@ -2465,7 +2580,7 @@
           <figcaption>
             I was into Spider-Man in elementary school and made a "web shooter". The straw
             is a spool for the string and I used a skewer with a magnet as the main projectile
-            to stick to magnetic objects.
+            to stick to magnetic objects. I also bent 3 paper clips as grapple hooks and attached them onto the projectile to hook onto other objects.
           </figcaption>
         </figure>
 
@@ -2528,6 +2643,18 @@
         <figure>
           <img loading="lazy" src="images/PC.jpeg"/>
             <figcaption>Building my first PC in elementary school
+            </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/pi.png"/>
+            <figcaption>Gift for my math teacher in 7th grade I designed in TinkerCAD
+            </figcaption>
+        </figure>
+
+        <figure>
+          <img loading="lazy" src="images/pencil-holders.jpeg"/>
+            <figcaption>Pencil holders I designed and printed in 6th grade for my mom.
             </figcaption>
         </figure>
 
